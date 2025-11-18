@@ -10,7 +10,7 @@ I am a data analyst with a strong passion for writing and tech. I am constantly 
 - Python
 
 ## My Projects
-- (Comparative Analysis of Hotel Pricing and Quality Between Mainland and Island Areas of Lagos State using Excel and Power Bi
+- Comparative Analysis of Hotel Pricing and Quality Between Mainland and Island Areas of Lagos State using Excel and Power Bi (https://github.com/Kenolyportfolio/Lagos-Performance-Hotel-Dashboard)
 
 ## Currently Learning
 - Advanced SQL
@@ -22,4 +22,3 @@ www.linkedin.com/in/balogun-kehinde
 
 
 
--->
